@@ -102,7 +102,7 @@ export const projectsData = [
   {
     title: "Solana Sec Bench",
     description:
-      "An open benchmark that tests AI models on finding, fixing and proving vulnerabilities in Solana programs (Anchor and Pinocchio), graded by running code in LiteSVM, not by a judge model. Sister benchmark to Sui Sec Bench, both on the shared sec-bench-core harness. Built at Quincy Labs.",
+      "An open benchmark of 20 cases that tests AI models on finding, fixing and proving vulnerabilities in Solana programs (Anchor and Pinocchio). Fixes and proofs are graded by running code in LiteSVM. Sister benchmark to Sui Sec Bench, both on the shared sec-bench-core harness. Built at Quincy Labs.",
     tags: ["Solana", "Rust", "Anchor", "Pinocchio", "LiteSVM", "Python", "LLM Evaluation", "Remotion"],
     imageUrl: solanaSecBenchImg,
     span: 2,
@@ -185,12 +185,12 @@ export const projectsData = [
 export const securityData = [
   {
     title: "Solana Sec Bench",
-    context: "Quincy Labs, first baseline",
+    context: "Quincy Labs, 20-case benchmark",
     description:
-      "An open benchmark that tests AI models on finding, fixing and proving vulnerabilities in Solana programs (Anchor and Pinocchio). Every answer is graded by running code in LiteSVM, not by a judge model. A fix must build, pass functional tests and block a withheld reference exploit. A proof must pass on the vulnerable program and fail on the fixed one. Across 5 local open-weight models and 3 cases (one clean control): Find 31/45, Fix 9/30, Prove 0/30 first try and 8/30 with test feedback. Finding, fixing and proving are different skills: the best finder (gpt-oss-20b) proved nothing.",
+      "An open benchmark that tests AI models on finding, fixing and proving vulnerabilities in Solana programs (Anchor and Pinocchio). Only patches and exploits are graded by running code, in LiteSVM. Detection is checked against the known answer. No judge model is used. A fix must build, pass functional tests and block a withheld reference exploit. A proof must pass on the vulnerable program and fail on the fixed one. Across 5 local open-weight models and 20 cases (6 clean controls), the best result per task was 10 of 14 bugs found, 9 of 14 fixed, and 4 of 13 exploited with test feedback. One case is left out of exploit scores because the prompt gave away its answer.",
     tags: ["Solana", "Rust", "Anchor", "Pinocchio", "LiteSVM", "Python", "LLM Evaluation"],
-    date: "Nov 2026",
-    note: "Small pilot, not a ranking",
+    date: "Dec 2026",
+    note: "Small benchmark, not a ranking",
     links: [
       { label: "View results", href: "https://quincylabs.org/research/solana-sec-bench" },
       { label: "Repository", href: "https://github.com/Quincy-Labs/solana-sec-bench" },
