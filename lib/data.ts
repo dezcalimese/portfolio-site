@@ -187,7 +187,7 @@ export const securityData = [
     title: "Solana Sec Bench",
     context: "Quincy Labs, 20-case benchmark",
     description:
-      "An open benchmark that tests AI models on finding, fixing and proving vulnerabilities in Solana programs (Anchor and Pinocchio). Only patches and exploits are graded by running code, in LiteSVM. Detection is checked against the known answer. No judge model is used. A fix must build, pass functional tests and block a withheld reference exploit. A proof must pass on the vulnerable program and fail on the fixed one. Across 5 local open-weight models and 20 cases (6 clean controls), the best result per task was 10 of 14 bugs found, 9 of 14 fixed, and 4 of 13 exploited with test feedback. One case is left out of exploit scores because the prompt gave away its answer.",
+      "An open benchmark that tests AI models on finding, fixing and proving vulnerabilities in Solana programs (Anchor and Pinocchio). Only patches and exploits are graded by running code, in LiteSVM. Detection is checked against the known answer. No judge model is used. A fix must build, pass functional tests and block a withheld reference exploit. A proof must pass on the vulnerable program and fail on the fixed one. Across 20 cases (6 clean controls), the best success rates among local open-weight models were 60% for finding the bug, 38% for fixing it, and 21% for exploiting it with test feedback. One case is left out of exploit scores because the prompt gave away its answer.",
     tags: ["Solana", "Rust", "Anchor", "Pinocchio", "LiteSVM", "Python", "LLM Evaluation"],
     date: "Dec 2026",
     note: "Small benchmark, not a ranking",
